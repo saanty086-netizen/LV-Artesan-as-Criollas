@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>LV Artesanías Criollas · Cuero hecho a mano</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f4ef;--panel:#fffdf9;--ink:#1c1612;--mute:#6b5f54;--tan:#b0894f;--tan-d:#8a6a38;--line:#d9cfc0;--dark:#14100d;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#17120f;--panel:#201a16;--ink:#f3ece1;--mute:#b3a695;--tan:#c9a066;--tan-d:#c9a066;--line:#3a3028;--dark:#0d0a08}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 Jost,system-ui,sans-serif}
+h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.15;margin:0}
+a{color:inherit}.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--dark);color:#f3ece1}
+header .wrap{display:flex;align-items:center;gap:20px;height:60px}
+header img{height:42px;width:42px;border-radius:50%;object-fit:cover}
+header b{font-family:Marcellus,serif;font-weight:400;font-size:19px;margin-right:auto}
+header a{text-decoration:none;font-size:15px;opacity:.85}header a:hover{opacity:1;color:#c9a066}
+@media(max-width:640px){header a.l{display:none}}
+.hero{background:var(--dark);color:#f3ece1;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding-top:64px;padding-bottom:72px}
+.hero h1{font-size:clamp(34px,5.4vw,60px)}.hero p{color:#cbbfae;max-width:46ch;font-size:18px;margin:18px 0 28px}
+.hide{aspect-ratio:1;border-radius:46% 54% 42% 58%/50% 44% 56% 50%;background:
+radial-gradient(ellipse 38% 30% at 30% 28%,#14100d 60%,transparent 61%),radial-gradient(ellipse 30% 36% at 78% 62%,#14100d 60%,transparent 61%),radial-gradient(ellipse 22% 18% at 24% 80%,#14100d 60%,transparent 61%),#f4efe6;
+display:grid;place-items:center;outline:2px dashed #b0894f;outline-offset:-14px;max-width:420px;justify-self:center;width:100%}
+.hide img{width:56%;border-radius:50%;box-shadow:0 0 0 6px #f4efe6}
+.btn{display:inline-block;background:var(--tan);color:#1c1612;border:0;padding:13px 24px;font:500 16px Jost,sans-serif;text-decoration:none;cursor:pointer;border-radius:2px}
+.btn:hover{background:#c9a066}.btn.o{background:none;border:1px solid var(--tan);color:inherit;margin-left:8px}.btn.o:hover{background:rgba(176,137,79,.15)}
+:focus-visible{outline:3px solid var(--tan);outline-offset:2px}
+section{padding:68px 0}h2{font-size:clamp(28px,4vw,40px);margin-bottom:8px}.sub{color:var(--mute);margin:0 0 28px;max-width:60ch}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:26px}
+.tabs button{background:none;border:1px solid var(--line);color:var(--ink);padding:8px 18px;border-radius:99px;font:400 15px Jost;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:24px}
+.card{background:var(--panel);border:1px solid var(--line);text-align:left;padding:0;cursor:pointer;font:inherit;color:inherit;display:flex;flex-direction:column}
+.card:hover{border-color:var(--tan)}
+.ph{aspect-ratio:4/3;display:grid;place-items:center;position:relative}
+.ph::after{content:"";position:absolute;inset:10px;border:1.5px dashed rgba(255,255,255,.55)}
+.ph::before{content:"";position:absolute;inset:0;mix-blend-mode:multiply;opacity:.55;background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .9 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+.ph svg{position:relative;z-index:1;width:46%;height:46%;stroke:#f1dfc2;fill:rgba(0,0,0,.18);stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 3px 3px rgba(0,0,0,.5))}
+.ph svg.bl{width:100%;height:100%;stroke:none;fill:none;filter:none}.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:2}.card .b{padding:16px 18px 20px}.card h3{font-size:20px}.card small{color:var(--mute);display:block;margin:4px 0 10px}.price{font-weight:500;color:var(--tan-d)}
+.courses{background:var(--dark);color:#f3ece1}.courses .sub{color:#cbbfae}.courses .card{background:#1d1713;border-color:#3a3028}
+.courses .price{color:#c9a066}.courses .card small{color:#b3a695}
+.feat{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--tan);margin-bottom:28px;background:#1d1713}
+.feat .ph{aspect-ratio:auto;min-height:260px}.feat .b{padding:30px}.feat h3{font-size:28px;margin:6px 0 10px}
+.tag{display:inline-block;background:var(--tan);color:#1c1612;font-size:13px;padding:2px 10px;border-radius:2px}
+.meta{display:flex;gap:18px;flex-wrap:wrap;color:#cbbfae;font-size:14px;margin:12px 0 20px}
+@media(max-width:760px){.hero .wrap,.feat{grid-template-columns:1fr}.hide{max-width:300px}}
+.about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px}.about p{color:var(--mute)}
+.pts{list-style:none;padding:0;margin:0}.pts li{padding:12px 0;border-bottom:1px dashed var(--line)}.pts b{font-family:Marcellus,serif;font-weight:400;font-size:19px;display:block}
+@media(max-width:760px){.about .wrap{grid-template-columns:1fr}}
+footer{background:var(--dark);color:#b3a695;padding:36px 0;font-size:14px;text-align:center}
+dialog{border:1px solid var(--tan);background:var(--panel);color:var(--ink);padding:0;width:min(640px,94vw);max-height:90vh;overflow:auto}
+dialog::backdrop{background:rgba(10,7,5,.7)}dialog .ph{aspect-ratio:16/7}dialog .b{padding:24px}
+dialog h3{font-size:28px;margin-bottom:6px}.x{position:absolute;right:10px;top:10px;z-index:2;background:#14100d;color:#fff;border:0;width:36px;height:36px;border-radius:50%;font-size:20px;cursor:pointer}
+.mods{padding-left:20px;margin:12px 0 20px}.mods li{padding:4px 0;border-bottom:1px dashed var(--line)}
+.row{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}.big{font:400 28px Marcellus,serif;color:var(--tan-d)}
+
+.btn{border-radius:99px;padding:15px 30px;font-size:17px;font-weight:500;box-shadow:0 6px 18px rgba(176,137,79,.35);transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}.btn.o{box-shadow:none}.btn.wa{background:#25d366;color:#07210f;box-shadow:0 6px 18px rgba(37,211,102,.35)}.btn.wa:hover{background:#3be07a}
+.bar{background:var(--tan);color:#1c1612;text-align:center;font-size:14px;padding:8px 14px;font-weight:500}
+.hero{background:radial-gradient(900px 420px at 85% 15%,rgba(176,137,79,.3),transparent 60%),var(--dark)}
+.hero .wrap{padding-top:78px;padding-bottom:84px}.hero h1{font-size:clamp(38px,6vw,68px)}
+.trust{display:flex;gap:10px 24px;flex-wrap:wrap;margin:30px 0 0;padding:0;list-style:none;color:#cbbfae;font-size:14.5px}
+.trust li:before{content:"✓";color:#c9a066;margin-right:8px}
+.card{position:relative;transition:transform .2s,border-color .2s}.card:hover{transform:translateY(-4px)}
+.bdg{position:absolute;left:12px;top:12px;z-index:3;background:#14100d;color:#f1d28a;font-size:13px;padding:3px 12px;border-radius:99px;border:1px solid #c9a066}
+.go{display:inline-block;margin-top:14px;width:100%;text-align:center;background:var(--ink);color:var(--bg);padding:10px;border-radius:99px;font-weight:500;font-size:15px}
+.card:hover .go{background:var(--tan);color:#1c1612}.courses .go{background:#c9a066;color:#1c1612}
+.cta{background:linear-gradient(135deg,#8a6a38,#b0894f 55%,#8a6a38);color:#1c1612;text-align:center;padding:64px 0}
+.cta h2{font-size:clamp(28px,4.4vw,44px)}.cta p{max-width:52ch;margin:10px auto 26px;font-size:18px}.cta .btn{background:#14100d;color:#f3ece1;box-shadow:0 8px 22px rgba(0,0,0,.3)}
+.fab{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:9;background:#25d366;color:#07210f;display:flex;align-items:center;gap:8px;padding:13px 20px;border-radius:99px;font-weight:500;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.fab svg{width:22px;height:22px;fill:currentColor}@media(max-width:520px){.fab span{display:none}.fab{padding:15px}}
+
+.hero{min-height:580px;display:flex;align-items:center;background:linear-gradient(90deg,#14100d 0%,#14100d 36%,rgba(20,16,13,.6) 58%,rgba(20,16,13,0) 100%),radial-gradient(ellipse 13% 24% at 66% 24%,#14100d 60%,transparent 61%),radial-gradient(ellipse 12% 20% at 90% 58%,#14100d 60%,transparent 61%),radial-gradient(ellipse 17% 14% at 74% 90%,#14100d 60%,transparent 61%),radial-gradient(ellipse 9% 16% at 97% 12%,#14100d 60%,transparent 61%),#f4efe6}
+.hero::after{content:"";position:absolute;inset:16px;border:2px dashed rgba(201,160,102,.75);pointer-events:none}
+.hero .wrap{display:block;width:100%}.hero .wrap>div{max-width:560px}
+header b{font-size:22px;letter-spacing:.02em}
+@media(max-width:760px){.hero{min-height:0;background:linear-gradient(rgba(20,16,13,.9),rgba(20,16,13,.84)),radial-gradient(ellipse 13% 24% at 66% 24%,#14100d 60%,transparent 61%),radial-gradient(ellipse 12% 20% at 90% 58%,#14100d 60%,transparent 61%),radial-gradient(ellipse 17% 14% at 74% 90%,#14100d 60%,transparent 61%),radial-gradient(ellipse 9% 16% at 97% 12%,#14100d 60%,transparent 61%),#f4efe6}.hero::after{inset:10px}}
+
+section{padding:84px 0}
+header .btn.sm,header .btn.sm:hover{padding:9px 20px;font-size:15px;opacity:1;color:#1c1612}
+.strip{background:var(--panel);border-bottom:1px solid var(--line)}.strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:28px 20px;text-align:center}
+.strip b{display:block;font:400 32px Marcellus,serif;color:var(--tan-d)}.strip span{color:var(--mute);font-size:14px}
+.story .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
+.pq{background:var(--dark);color:#f3ece1;padding:48px 38px;position:relative;font:400 26px/1.35 Marcellus,serif}
+.pq::after{content:"";position:absolute;inset:10px;border:1.5px dashed rgba(201,160,102,.7);pointer-events:none}.pq small{display:block;margin-top:18px;font:400 15px Jost,sans-serif;color:#c9a066}
+.story p{color:var(--mute);font-size:17px;max-width:58ch}.story h2{margin-bottom:16px}
+.cgrid{display:grid;grid-template-columns:1.5fr 1fr;gap:48px;align-items:start}
+.ok{list-style:none;padding:0;margin:16px 0 26px}.ok li{padding:6px 0 6px 28px;position:relative}.ok li:before{content:"✓";position:absolute;left:0;color:#c9a066}
+.courses h3.h{font-size:22px;margin:26px 0 6px}
+details{border-bottom:1px solid #3a3028;padding:13px 0}summary{cursor:pointer;font-size:17px}details p{color:#b3a695;margin:8px 0 0}
+.pc{position:sticky;top:80px;background:#f7f4ef;color:#1c1612;padding:30px;border-top:4px solid var(--tan)}
+.pc s{color:#8a7d6e}.pc .p2{font:400 48px/1.1 Marcellus,serif;display:block}.pc .btn{display:block;width:100%;text-align:center;margin:20px 0 10px}
+.pc small{color:#6b5f54;display:block;text-align:center}.pc ul{list-style:none;padding:0;margin:18px 0 0;font-size:15px}.pc li{padding:5px 0;border-top:1px dashed #d9cfc0}
+.hot{background:#b3261e;color:#fff;font-size:13px;padding:3px 12px;border-radius:99px;display:inline-block;margin-bottom:12px}
+.more{margin-top:56px}.more .grid{margin-top:16px}
+.tc{background:var(--panel);border:1px solid var(--line);padding:26px}.tc p{margin:8px 0 14px}.tc b{color:var(--tan-d);font-weight:500}.tc i{color:var(--tan);font-style:normal;letter-spacing:2px}
+.faq details{border-color:var(--line)}.faq details p{color:var(--mute)}.faq .wrap{max-width:760px}
+@media(max-width:860px){.strip .wrap{grid-template-columns:1fr 1fr}.story .wrap,.cgrid{grid-template-columns:1fr;gap:32px}.pc{position:static}}
+
+.ph{background:radial-gradient(ellipse at 50% 30%,#f3eadb,#cbbb9f 88%)}.ph::before{opacity:.15}.ph::after{border-color:rgba(70,45,20,.3)}
+.ph svg.bl{transition:transform .6s ease}.card:hover .ph svg.bl{transform:scale(1.06)}
+.card{box-shadow:0 14px 30px -20px rgba(40,25,10,.55)}.card .b{padding:18px 20px 22px}.card h3{font-size:21px}.price{font-size:19px}
+section h2::after{content:"";display:block;width:70px;border-top:2px dashed var(--tan);margin-top:14px}.cta h2::after{border-color:#1c1612;margin:14px auto 0}
+.hero .wrap{position:relative;z-index:2}
+.hp{position:absolute;z-index:1;pointer-events:none;filter:drop-shadow(0 18px 22px rgba(0,0,0,.45));animation:fl 7s ease-in-out infinite}.hp svg{width:100%;height:auto;display:block}
+.hp1{right:14%;top:7%;width:min(36vw,470px);transform:rotate(-9deg)}.hp2{right:3%;bottom:6%;width:min(23vw,290px);animation-delay:-3s;transform:rotate(7deg)}
+@media(max-width:1100px){.hp{display:none}}
+@keyframes fl{0%,100%{translate:0 0}50%{translate:0 -14px}}
+@keyframes rise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+.hero .wrap>div>*{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.hero .wrap>div>:nth-child(2){animation-delay:.12s}.hero .wrap>div>:nth-child(3){animation-delay:.24s}.hero .wrap>div>:nth-child(4){animation-delay:.34s}.hero .wrap>div>:nth-child(5){animation-delay:.44s}.hero .wrap>div>:nth-child(6){animation-delay:.54s}
+.btn{position:relative;overflow:hidden}.btn::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,rgba(255,255,255,.45) 50%,transparent 65%);transform:translateX(-120%);animation:shine 4.5s 2s infinite}
+@keyframes shine{0%,60%{transform:translateX(-120%)}100%{transform:translateX(120%)}}
+.fab{animation:pulse 2.4s infinite}@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.6),0 8px 24px rgba(0,0,0,.35)}100%{box-shadow:0 0 0 18px rgba(37,211,102,0),0 8px 24px rgba(0,0,0,.35)}}
+.hot{animation:beat 1.8s infinite}@keyframes beat{50%{transform:scale(1.06)}}
+dialog[open]{animation:pop .3s ease}@keyframes pop{from{opacity:0;transform:scale(.94) translateY(10px)}}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}.rv.in{opacity:1;transform:none;transition:opacity .8s ease,transform .25s ease,border-color .2s}.card.rv.in:hover{transform:translateY(-4px)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+
+.hero{min-height:620px;background:radial-gradient(ellipse 40% 66% at 71% 50%,#f3e6cc 0,#d8c096 38%,rgba(216,192,150,0) 100%),radial-gradient(ellipse 90% 120% at 70% 50%,#3a2314,#16100b)}
+.hero::before{content:"";position:absolute;inset:0;mix-blend-mode:multiply;opacity:.22;pointer-events:none;background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .9 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+.hero p,.trust{color:#eadfcb}.hero h1{text-shadow:0 2px 18px rgba(0,0,0,.45)}
+.hp1{right:15%;top:5%;width:min(34vw,440px)}.hp2{right:3%;bottom:5%;width:min(21vw,270px)}.hp3{right:27%;bottom:2%;width:min(19vw,240px);transform:rotate(-5deg);animation-delay:-5s}
+@media(max-width:1180px){.hp{display:none}}
+@media(max-width:760px){.hero{min-height:0;background:radial-gradient(ellipse 120% 100% at 50% 0,#3a2314,#16100b)}}
+.btn{font-weight:600;letter-spacing:.01em;font-size:17px;text-shadow:none}.btn::after{background:linear-gradient(110deg,transparent 35%,rgba(255,255,255,.28) 50%,transparent 65%)}
+.btn.o{background:rgba(22,16,11,.7);border:2px solid #f1d28a;color:#fff;box-shadow:none}.btn.o:hover{background:#f1d28a;color:#16100b}
+.btn.wa{color:#04200c}.go{font-weight:600}
+.cta .btn.o{background:transparent;border:2px solid #16100b;color:#16100b}.cta .btn.o:hover{background:#16100b;color:#f3ece1}
+html{-webkit-text-size-adjust:100%}body{overflow-x:hidden}svg,img{max-width:100%}
+@media(max-width:640px){
+body{font-size:15.5px}section{padding:56px 0}.wrap{padding:0 16px}h2{font-size:28px}
+header .wrap{gap:10px;height:56px}header b{font-size:16.5px;white-space:nowrap}header .btn.sm{padding:8px 14px;font-size:14px;white-space:nowrap}
+.bar{font-size:12.5px;padding:7px 10px}
+.hero .wrap{padding-top:44px;padding-bottom:52px}.hero h1{font-size:34px}.hero p{font-size:16px}
+.hero .btn{display:block;width:100%;text-align:center;margin:0 0 12px}.btn.o{margin-left:0}
+.trust{margin-top:20px;font-size:13.5px}
+.strip .wrap{padding:20px 16px;gap:14px}.strip b{font-size:26px}
+.pq{font-size:21px;padding:34px 26px}.story p{font-size:16px}
+.tabs{flex-wrap:nowrap;overflow-x:auto;margin-right:-16px;padding-bottom:6px;-webkit-overflow-scrolling:touch}.tabs button{white-space:nowrap}
+#prods,#crs{grid-template-columns:repeat(2,1fr);gap:12px}
+#prods .card h3,#crs .card h3{font-size:16px;line-height:1.2}
+.card .b{padding:12px 12px 14px}.card small{font-size:12.5px;margin:2px 0 6px}.price{font-size:16px}
+.go{margin-top:10px;padding:9px 6px;font-size:14px}
+.bdg{left:8px;top:8px;font-size:11px;padding:2px 9px}.ph::after{inset:6px}
+.pc{padding:24px}.pc .p2{font-size:40px}
+.cta{padding:48px 0}.cta .btn{display:block;width:100%;margin:0 0 12px;text-align:center}.cta .btn.o{margin-left:0}
+dialog .ph{aspect-ratio:4/3}dialog .b{padding:18px}dialog h3{font-size:24px}dialog .btn{width:100%;text-align:center}
+.fab{right:12px}.faq summary{font-size:16px}
+}
+.cgrid{grid-template-areas:"h a" "d a";column-gap:48px;row-gap:0}.chead{grid-area:h}.cdet{grid-area:d}.pc{grid-area:a;align-self:start}.rm{display:none}
+@media(max-width:860px){.cgrid{grid-template-areas:"h" "a" "d";gap:22px}.cmore{display:none;margin-top:6px}.cmore.open{display:block;animation:rise .5s both}.rm{display:block;width:100%;text-align:center;margin:0}.chead .sub{font-size:16px!important;margin-bottom:0}.chead h2{font-size:26px}.pc li:nth-child(n+3){display:none}}
+.card{height:100%}.card .b{flex:1;display:flex;flex-direction:column;width:100%}.card .price{margin-bottom:14px}.card .go{margin-top:auto}
+@media(max-width:640px){.card .price{margin-bottom:10px}.card .go{margin-top:auto}}
+.card h3{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:1.2;min-height:2.4em}
+.card small{min-height:1.4em}
+.dsc{color:var(--mute);font-size:14.5px;line-height:1.45;margin:0 0 12px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;min-height:4.35em}.courses .dsc{color:#b3a695}
+.card .price{display:block;margin-top:auto;margin-bottom:12px}.card .go{margin-top:0}
+@media(max-width:640px){.dsc{font-size:13px;margin-bottom:10px}.card .price{margin-bottom:10px}}
+
+.fm{padding-top:22px}.fm h3{padding-right:36px}
+.sum{display:flex;justify-content:space-between;gap:12px;padding:12px 14px;background:var(--bg);border:1px dashed var(--tan);margin:12px 0 2px}.sum span{color:var(--tan-d);font-weight:500;white-space:nowrap}
+.fm label{display:block;font-size:14px;margin:14px 0 5px;color:var(--mute)}
+.fm input,.fm select,.fm textarea{width:100%;padding:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:400 16px Jost,sans-serif;border-radius:4px}
+.fm input:focus,.fm select:focus,.fm textarea:focus{border-color:var(--tan);outline:2px solid var(--tan)}
+.fr{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:480px){.fr{grid-template-columns:1fr}}
+.fm .btn{display:block;width:100%;margin-top:22px;text-align:center}.nt{display:block;margin-top:10px;color:var(--mute);font-size:13px;text-align:center}
+.tot{font:400 24px Marcellus,serif;color:var(--tan-d);padding:6px 0}
+.cta .wrap{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:14px}.cta h2,.cta p{flex:0 0 100%}.cta p{margin-bottom:12px}
+.cta .btn{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;min-height:58px;margin:0;padding:0 32px;border:2px solid #16100b;line-height:1}
+@media(max-width:640px){.cta .btn{width:100%}}
+</style>
+</head>
+<body><svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<filter id="lg"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="3" seed="4"/><feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .6 0"/><feComposite in2="SourceGraphic" operator="in"/><feBlend in2="SourceGraphic" mode="multiply"/></filter>
+<linearGradient id="sh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".34"/><stop offset=".55" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".45"/></linearGradient>
+<linearGradient id="gd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6df9e"/><stop offset=".5" stop-color="#b88a3e"/><stop offset="1" stop-color="#7d5a22"/></linearGradient>
+<linearGradient id="sv" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f4f4"/><stop offset=".5" stop-color="#9a9a9a"/><stop offset="1" stop-color="#d8d8d8"/></linearGradient></defs></svg>
+<div class="bar">Envíos a todo el país · Cada pieza se hace a tu medida · Consultá sin compromiso</div>
+<header><div class="wrap"><b>LV Artesanías Criollas</b>
+<a class="l" href="#productos">Productos</a><a class="l" href="#curso">Cursos</a><a class="l" href="#nosotros">Nosotros</a><a class="l" href="#faq">Preguntas</a><a class="btn sm" href="#curso">Inscribirme</a></div></header>
+
+<div class="hero"><div class="wrap"><div>
+<h1>Cuero hecho a mano. Y un oficio que podés aprender.</h1>
+<p>Hacemos cintos, billeteras y accesorios criollos con costura a mano. Y te enseñamos, paso a paso, a hacer los tuyos aunque nunca hayas tocado una aguja de talabartero.</p>
+<a class="btn" href="#curso">Quiero aprender el oficio</a><a class="btn o" href="#productos">Ver productos</a>
+<ul class="trust"><li>Hecho a mano</li><li>Cuero de curtición vegetal</li><li>Envíos a todo el país</li></ul></div></div></div>
+
+<div class="strip"><div class="wrap"><div><b>6</b><span>módulos paso a paso</span></div><div><b>8 h</b><span>de clases en video</span></div><div><b>100%</b><span>hecho a mano</span></div><div><b>24 h</b><span>respuesta por WhatsApp</span></div></div></div>
+
+<section id="nosotros" class="story"><div class="wrap">
+<div class="pq">“Una pieza de cuero bien hecha te acompaña toda la vida.”<small>Equipo de LV Artesanías Criollas</small></div>
+<div><h2>Empezamos con un cinto y una mesa prestada</h2>
+<p>Sabemos lo difícil que es encontrar cuero criollo bien trabajado, sin costuras flojas ni materiales baratos. Por eso cada pieza pasa por nuestras manos de principio a fin.</p>
+<p>Y también sabemos lo que es querer aprender el oficio y no saber por dónde empezar. Por eso armamos un curso claro, con lo que nos hubiera gustado que nos enseñen cuando arrancamos.</p>
+<a class="btn" href="#curso">Conocé el curso</a></div></div></section>
+
+<section id="productos" style="background:var(--panel)"><div class="wrap">
+<h2>Nuestros productos</h2><p class="sub">Cada pieza se hace por encargo. Tocá un producto para ver el detalle y pedirlo por WhatsApp.</p>
+<div class="tabs" id="tabs"></div><div class="grid" id="prods"></div></div></section>
+
+<section id="curso" class="courses"><div class="wrap">
+<div class="cgrid"><div class="chead">
+<span class="hot">Lanzamiento · quedan 12 cupos</span>
+<h2>Aprendé marroquinería en cuero desde cero</h2>
+<p class="sub" style="font-size:18px">En 6 módulos hacés tu primera billetera a mano con técnicas de taller. No necesitás experiencia previa.</p>
+</div>
+<div class="cdet"><button class="btn o rm" id="rm" aria-expanded="false">Leer más sobre el curso ▾</button><div class="cmore">
+<h3 class="h">Al terminar vas a poder</h3>
+<ul class="ok"><li>Elegir el cuero y las herramientas correctas sin gastar de más</li><li>Cortar y coser a mano con terminación profesional</li><li>Hacer billeteras y accesorios para vos, para regalar o para vender</li><li>Tener tu primera pieza terminada, hecha por vos</li></ul>
+<h3 class="h">Programa del curso</h3><div id="mods"></div>
+<h3 class="h">Incluye</h3><ul class="ok"><li>Acceso de por vida a las clases en video</li><li>Plantillas descargables para cortar</li><li>Ayuda directa por WhatsApp</li><li>Certificado de finalización</li></ul></div></div>
+<aside class="pc"><s>Antes $55.000</s><span class="p2">$35.000</span><small style="margin:4px 0 0">o 3 cuotas de $11.667</small>
+<button class="btn wa" onclick="buy('c',0)">Inscribirme ahora</button>
+<small>Precio de lanzamiento por tiempo limitado</small>
+<ul><li>6 módulos · 8 horas de clases</li><li>Para principiantes</li><li>Garantía de 7 días</li><li>Medios de pago: transferencia, Mercado Pago, tarjeta</li></ul></aside></div>
+<div class="more"><h3 class="h">Más cursos</h3><div class="grid" id="crs"></div></div></div></section>
+
+<section id="faq" class="faq" style="background:var(--panel)"><div class="wrap"><h2>Preguntas frecuentes</h2><div style="margin-top:20px">
+<details><summary>¿Necesito experiencia para hacer el curso?</summary><p>No. El curso empieza desde cero y explica cada herramienta y cada punto de costura.</p></details>
+<details><summary>¿Qué materiales necesito?</summary><p>Te pasamos una lista de herramientas básicas y dónde conseguirlas. Con una inversión baja podés empezar.</p></details>
+<details><summary>¿Por cuánto tiempo tengo acceso?</summary><p>El acceso es de por vida, para que veas las clases las veces que quieras.</p></details>
+<details><summary>¿Cómo puedo pagar?</summary><p>Por transferencia, Mercado Pago o tarjeta. Coordinamos todo por WhatsApp.</p></details>
+<details><summary>¿Hacen envíos de los productos?</summary><p>Sí, enviamos a todo el país. Te pasamos el costo antes de confirmar el pedido.</p></details></div></div></section>
+
+<div class="cta"><div class="wrap"><h2>Tu primera pieza de cuero empieza hoy</h2><p>Aprendé el oficio con nosotros o pedinos algo hecho a tu medida. Te respondemos por WhatsApp.</p>
+<button class="btn" onclick="buy('c',0)">Quiero inscribirme</button><a class="btn o" target="_blank" rel="noopener" href="https://wa.me/5492634214147?text=Hola!%20Quiero%20pedir%20algo%20a%20medida">Pedir algo a medida</a></div></div>
+<footer id="contacto"><div class="wrap"><p><b style="color:#f3ece1">LV Artesanías Criollas</b></p>
+<p>WhatsApp: <a href="https://wa.me/5492634214147">+54 9 2634 21-4147</a> · Instagram: @lvartesaniascriollas</p>
+<p>Sitio de demostración: productos, precios y cursos de ejemplo.</p></div></footer>
+
+<a class="fab" target="_blank" rel="noopener" href="https://wa.me/5492634214147?text=Hola!%20Quiero%20hacer%20una%20consulta" aria-label="Escribinos por WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 00-8.6 15L2 22l5.2-1.4A10 10 0 1012 2zm5.2 14.1c-.2.6-1.300 1.200-1.800 1.200-.5.100-1 .2-3.300-.7-2.800-1.100-4.600-4-4.700-4.200-.100-.2-1.100-1.500-1.100-2.800s.7-2 1-2.300c.2-.3.500-.3.700-.3h.5c.2 0 .4 0 .6.500l.8 2c.1.2.1.400 0 .5l-.4.600c-.1.200-.3.300-.1.600.2.300.8 1.300 1.700 2.100 1.200 1 2.100 1.300 2.400 1.500.3.100.5.100.6-.1l.9-1.100c.2-.3.400-.2.600-.1l1.900.9c.3.100.5.200.5.300.1.200.1.800-.1 1.300z"/></svg><span>Escribinos</span></a>
+<dialog id="dlg"><button class="x" aria-label="Cerrar" onclick="dlg.close()">×</button><div id="dc"></div></dialog>
+
+<script>
+const WA="5492634214147";
+const ic={belt:'<rect x="3" y="9" width="18" height="6" rx="1"/><rect x="9" y="8" width="5" height="8" rx="1"/><path d="M17 12h1"/>',
+wallet:'<rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M16 14h2"/>',
+mate:'<path d="M6 8h12l-1.5 11h-9z"/><path d="M12 8V2M9 8l3-4"/>',
+key:'<circle cx="8" cy="8" r="4"/><path d="M11 11l9 9M16 16l2-2M18 18l2-2"/>',
+bag:'<path d="M5 8h14l1 12H4z"/><path d="M9 8a3 3 0 016 0"/>',
+book:'<path d="M4 5h7a2 2 0 012 2v13a2 2 0 00-2-2H4zM20 5h-7a2 2 0 00-2 2v13a2 2 0 012-2h7z"/>',
+braid:'<path d="M5 3c10 4-10 8 0 12s-5 6-1 6M12 3c10 4-10 8 0 12M19 3c-10 4 10 8 0 12"/>',
+cut:'<circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.5 8l11 10M8.5 16l11-10"/>'};
+const svg=k=>`<svg viewBox="0 0 24 24">${ic[k]}</svg>`;
+/* IMÁGENES: poné tus fotos en la carpeta img/ con estos nombres (JPG 1200x900). Si falta una, se muestra la ilustración. */
+const P=[
+{img:"img/cinto-trenzado.jpg",n:"Cinto criollo trenzado",c:"Cinturones",p:48500,i:"belt",col:"#7a4a26",d:"Cinto de cuero vacuno con trenzado de 4 tientos y hebilla de bronce. Ancho 4 cm. Se hace a tu medida."},
+{img:"img/cinto-liso.jpg",n:"Cinto liso con costura",c:"Cinturones",p:36000,i:"belt",col:"#3b2418",d:"Cinto de cuero grueso con costura a mano en los bordes y hebilla de acero. Ancho 3,5 cm."},
+{img:"img/billetera-clasica.jpg",n:"Billetera clásica",c:"Billeteras",p:29500,i:"wallet",col:"#5b3a22",d:"Seis tarjeteros, dos bolsillos para billetes y cierre de botón. Cuero vaquetilla cosido a mano."},
+{img:"img/porta-documentos.jpg",n:"Porta documentos",c:"Billeteras",p:34000,i:"wallet",col:"#8a5a30",d:"Para DNI, licencia y tarjetas. Cuero flor con grabado de iniciales opcional."},
+{img:"img/funda-mate.jpg",n:"Funda para mate",c:"Mates",p:41000,i:"mate",col:"#6a4326",d:"Funda de cuero que protege tu mate. Incluye correa regulable para llevar al hombro."},
+{img:"img/matero.jpg",n:"Matero de cuero",c:"Mates",p:78000,i:"bag",col:"#4a2c1b",d:"Bolso para mate, termo y bombilla. Interior forrado y bolsillo para el azúcar o la yerba."},
+{img:"img/llavero.jpg",n:"Llavero trenzado",c:"Accesorios",p:9800,i:"key",col:"#9a6b3a",d:"Llavero en trenza redonda con argolla de acero. Disponible en marrón, negro y natural."},
+{img:"img/pulsera.jpg",n:"Pulsera de tiento",c:"Accesorios",p:12500,i:"braid",col:"#2e1d14",d:"Pulsera trenzada con broche de bronce. Talle ajustable."}];
+const C=[
+{img:"img/curso-introduccion.jpg",id:"c1",n:"Introducción a la marroquinería en cuero",lv:"Principiante",mod:"Online",dur:"6 módulos · 8 horas",p:35000,i:"cut",col:"#7a4a26",
+d:"Aprendé a cortar, pegar, marcar y coser a mano. Al terminar vas a tener hecha tu propia billetera.",
+m:["Herramientas y materiales","Tipos de cuero y cómo elegirlos","Corte con plantilla","Costura a mano (punto de talabartero)","Terminación de bordes","Proyecto final: billetera"]},
+{img:"img/curso-trenzado.jpg",id:"c2",n:"Trenzado criollo en tientos",lv:"Intermedio",mod:"Online",dur:"4 módulos · 5 horas",p:28000,i:"braid",col:"#3b2418",d:"Preparación de tientos y trenzas de 4, 6 y 8 cabos para llaveros, pulseras y cintos.",
+m:["Preparar el tiento","Trenza de 4 cabos","Trenza de 6 y 8 cabos","Remates y terminaciones"]},
+{img:"img/taller-cinto.jpg",id:"c3",n:"Taller presencial: cinto a medida",lv:"Todos los niveles",mod:"Presencial",dur:"1 jornada · 5 horas",p:45000,i:"belt",col:"#5b3a22",d:"Una tarde en el taller para hacer tu cinto de principio a fin. Cupos limitados, materiales incluidos.",
+m:["Elección del cuero","Corte y medidas","Costura y bordes","Colocación de hebilla"]}];
+const $=s=>document.querySelector(s),fm=n=>"$"+n.toLocaleString("es-AR");
+const wa=t=>`https://wa.me/${WA}?text=${encodeURIComponent(t)}`;
+const ph=(x,cl="")=>`<div class="ph ${cl}">${art(x)}${x.img?`<img src="${x.img}" alt="${x.n}" loading="lazy" onerror="this.remove()">`:""}</div>`;
+const belt=x=>{const c=x.col,br=/renzado/.test(x.n),id='g'+c.slice(1);let d='';
+if(br)for(let i=0;i<8;i++){const p=130+i*20;d+=`<path d='M${p} 150l10-17 10 17-10 17z' fill='rgba(255,225,170,.16)' stroke='rgba(255,235,200,.6)' stroke-width='1.6'/><path d='M${p+10} 150h0' stroke='rgba(0,0,0,.3)' stroke-width='3'/>`}
+let h='';for(let k=0;k<(br?3:6);k++)h+=`<circle cx='${(br?296:232)+k*22}' cy='150' r='4.5' fill='rgba(0,0,0,.55)' stroke='rgba(255,235,200,.35)'/>`;
+const S='M60 118H340L388 150L340 182H60Z';
+return `<svg class='bl' viewBox='0 0 400 300' role='img' aria-label='${x.n}'><defs><linearGradient id='${id}' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#fff' stop-opacity='.3'/><stop offset='.5' stop-color='#fff' stop-opacity='0'/><stop offset='1' stop-color='#000' stop-opacity='.4'/></linearGradient></defs>
+<ellipse cx='225' cy='208' rx='185' ry='9' fill='rgba(0,0,0,.28)'/>
+<path d='${S}' fill='${c}'/><path d='${S}' fill='url(#${id})'/>
+<path d='M70 126H336M70 174H336' stroke='rgba(255,235,200,.8)' stroke-width='1.6' stroke-dasharray='6 5'/>${d}${h}
+<path d='M54 150H114' stroke='#d9b36a' stroke-width='8' stroke-linecap='round'/>
+<rect x='118' y='112' width='18' height='76' rx='4' fill='${c}'/><rect x='118' y='112' width='18' height='76' rx='4' fill='rgba(0,0,0,.28)' stroke='rgba(255,235,200,.5)' stroke-dasharray='4 3'/>
+<rect x='20' y='94' width='70' height='112' rx='16' fill='none' stroke='#b88a3e' stroke-width='11'/><rect x='20' y='94' width='70' height='112' rx='16' fill='none' stroke='#f1d28a' stroke-width='3' opacity='.7'/>
+</svg>`};
+const BD={0:"Destacado",4:"Nuevo",6:"Ideal para regalar"};
+const lea=(t,a,c)=>`<${t} ${a} fill='${c}' filter='url(#lg)'/><${t} ${a} fill='url(#sh)'/>`;
+const sd=(w)=>`<ellipse cx='200' cy='268' rx='${w}' ry='10' fill='rgba(40,25,10,.3)'/>`;
+const stc="stroke='rgba(255,235,200,.75)' stroke-width='1.6' stroke-dasharray='6 5' fill='none'";
+const dm=(cx,y)=>`<path d='M${cx} ${y-12}l11 12-11 12-11-12z' fill='rgba(255,225,170,.16)' stroke='rgba(255,235,200,.6)' stroke-width='1.5'/>`;
+const art=x=>{const c=x.col,k=x.i;if(k=='belt')return belt(x);let o='';
+if(k=='wallet'||k=='cut'){const t=/documentos/.test(x.n),w=t?200:270,h=t?230:170,X=200-w/2,Y=t?36:72;
+o=sd(w/2+20)+(t?'':lea('rect',`x="120" y="${Y-28}" width="110" height="52" rx="5"`,'#ece5d6'))+lea('rect',`x="${X}" y="${Y}" width="${w}" height="${h}" rx="16"`,c)+`<rect x='${X+12}' y='${Y+12}' width='${w-24}' height='${h-24}' rx='9' ${stc}/><path d='M200 ${Y+14}V${Y+h-14}' stroke='rgba(0,0,0,.35)' stroke-width='3'/><circle cx='${X+w-26}' cy='${Y+h/2}' r='9' fill='url(#gd)'/>`}
+else if(k=='mate'){o=sd(95)+lea('path','d="M128 92Q104 190 150 250H250Q296 190 272 92Z"',c)+`<path d='M139 168Q200 192 261 168M146 214Q200 236 254 214' ${stc}/><ellipse cx='200' cy='92' rx='72' ry='15' fill='#2a1a0f'/><ellipse cx='200' cy='92' rx='72' ry='15' fill='none' stroke='url(#gd)' stroke-width='5'/><ellipse cx='200' cy='94' rx='56' ry='8' fill='#5f7a2e'/><path d='M214 93L262 16' stroke='url(#sv)' stroke-width='5' stroke-linecap='round'/><ellipse cx='263' cy='14' rx='9' ry='4' fill='url(#sv)'/>`}
+else if(k=='bag'){o=sd(130)+`<path d='M138 120C138 34 262 34 262 120' stroke='${c}' stroke-width='14' fill='none' stroke-linecap='round'/>`+lea('rect','x="90" y="112" width="220" height="142" rx="20"',c)+`<path d='M90 134Q200 216 310 134V112H90Z' fill='rgba(0,0,0,.24)' stroke='rgba(255,235,200,.55)' stroke-dasharray='5 4'/><rect x='186' y='172' width='28' height='26' rx='5' fill='url(#gd)'/>`}
+else if(k=='key'){o=sd(60)+`<circle cx='200' cy='62' r='30' fill='none' stroke='url(#sv)' stroke-width='7'/>`+lea('rect','x="182" y="90" width="36" height="152" rx="14"',c)+[0,1,2,3,4,5].map(i=>dm(200,112+i*22)).join('')+lea('circle','cx="200" cy="250" r="18"',c)}
+else{const e=`cx='200' cy='150' rx='112' ry='74' fill='none'`;o=sd(125)+`<ellipse ${e} stroke='${c}' stroke-width='26' filter='url(#lg)'/><ellipse ${e} stroke='rgba(255,225,170,.35)' stroke-width='24' stroke-dasharray='9 9'/><ellipse ${e} stroke='url(#sh)' stroke-width='26'/><rect x='292' y='128' width='34' height='30' rx='6' fill='url(#gd)' transform='rotate(18 309 143)'/>`}
+return `<svg class='bl' viewBox='0 0 400 300' role='img' aria-label='${x.n}'>${o}</svg>`};
+let cat="Todos";
+function tabs(){const cs=["Todos",...new Set(P.map(x=>x.c))];
+$("#tabs").innerHTML=cs.map(c=>`<button aria-pressed="${c==cat}" onclick="cat='${c}';tabs();prods()">${c}</button>`).join("")}
+function prods(){$("#prods").innerHTML=P.map((x,i)=>({x,i})).filter(o=>cat=="Todos"||o.x.c==cat).map(({x,i})=>
+`<button class="card" onclick="openP(${i})">${BD[i]?`<span class="bdg">${BD[i]}</span>`:""}${ph(x)}<div class="b"><h3>${x.n}</h3><small>${x.c}</small><p class="dsc">${x.d}</p><span class="price">${fm(x.p)}</span><span class="go">Lo quiero</span></div></button>`).join("");rv()}
+const PROV=["Buenos Aires","CABA","Catamarca","Chaco","Chubut","Córdoba","Corrientes","Entre Ríos","Formosa","Jujuy","La Pampa","La Rioja","Mendoza","Misiones","Neuquén","Río Negro","Salta","San Juan","San Luis","Santa Cruz","Santa Fe","Santiago del Estero","Tierra del Fuego","Tucumán"];
+function buy(t,i){const pr=t=='p',x=pr?P[i]:C[i],op=a=>a.map(n=>`<option>${n}</option>`).join('');
+$("#dc").innerHTML=`<div class="b fm"><h3>${pr?'Completá tu pedido':'Inscribite al curso'}</h3><div class="sum"><b>${x.n}</b><span>${fm(x.p)}</span></div>
+<form id="ck">${pr?`<div class="fr"><div><label for="q">Cantidad</label><select id="q">${op([1,2,3,4,5])}</select></div><div><label>Total</label><div class="tot" id="tot">${fm(x.p)}</div></div></div>
+<label for="dt">Medida, color o detalle</label><textarea id="dt" rows="2" placeholder="Ej: largo del cinto, color, iniciales a grabar"></textarea>`:''}
+<label for="nm">Nombre y apellido</label><input id="nm" required autocomplete="name">
+<div class="fr"><div><label for="tl">Teléfono / WhatsApp</label><input id="tl" type="tel" required autocomplete="tel"></div><div><label for="em">Email${pr?' (opcional)':''}</label><input id="em" type="email" ${pr?'':'required'} autocomplete="email"></div></div>
+${pr?`<div class="fr"><div><label for="pv">Provincia</label><select id="pv" required><option value="">Elegí…</option>${op(PROV)}</select></div><div><label for="lc">Localidad</label><input id="lc" required autocomplete="address-level2"></div></div>
+<div class="fr"><div><label for="dr">Calle y número</label><input id="dr" required autocomplete="street-address"></div><div><label for="cp">Código postal</label><input id="cp" required inputmode="numeric" autocomplete="postal-code"></div></div>`:''}
+<label for="pg">Forma de pago</label><select id="pg">${op(["Transferencia bancaria","Mercado Pago","Tarjeta (a coordinar)"])}</select>
+${pr?'<label for="ob">Observaciones (opcional)</label><textarea id="ob" rows="2" placeholder="Ej: horario de entrega, piso o depto"></textarea>':''}
+<button class="btn wa" type="submit">Enviar pedido por WhatsApp</button><small class="nt">Se abre WhatsApp con tus datos ya escritos. Te confirmamos el costo de envío y el pago por ahí.</small></form></div>`;
+if(pr)$("#q").onchange=()=>$("#tot").textContent=fm(x.p*$("#q").value);
+$("#ck").onsubmit=e=>{e.preventDefault();const g=id=>($("#"+id)?$("#"+id).value:"").trim();
+const m=pr?`*NUEVO PEDIDO - LV Artesanías Criollas*\nProducto: ${x.n}\nCantidad: ${g("q")}\nTotal productos: ${fm(x.p*g("q"))}\nDetalle: ${g("dt")||"-"}\n\n*Datos de envío*\nNombre: ${g("nm")}\nTeléfono: ${g("tl")}\nEmail: ${g("em")||"-"}\nProvincia: ${g("pv")}\nLocalidad: ${g("lc")}\nDirección: ${g("dr")}\nCódigo postal: ${g("cp")}\n\nPago: ${g("pg")}\nObservaciones: ${g("ob")||"-"}`
+:`*NUEVA INSCRIPCIÓN - LV Artesanías Criollas*\nCurso: ${x.n}\nPrecio: ${fm(x.p)}\n\nNombre: ${g("nm")}\nTeléfono: ${g("tl")}\nEmail: ${g("em")}\nPago: ${g("pg")}`;
+const u=wa(m);window.open(u,"_blank");
+$("#dc").innerHTML=`<div class="b fm"><h3>¡Casi listo!</h3><p>Se abrió WhatsApp con tu ${pr?"pedido":"inscripción"} escrito. <b>Tocá "Enviar" en WhatsApp</b> para que nos llegue. Si no se abrió, usá este botón:</p><a class="btn wa" target="_blank" rel="noopener" href="${u}">Abrir WhatsApp</a></div>`}
+if(!dlg.open)dlg.showModal()}
+function openP(i){const x=P[i];$("#dc").innerHTML=`${ph(x)}<div class="b"><h3>${x.n}</h3><small style="color:var(--mute)">${x.c}</small><p>${x.d}</p>
+<div class="row"><span class="big">${fm(x.p)}</span><button class="btn" onclick="buy('p',${i})">Comprar ahora</button></div><p style="margin:16px 0 0;font-size:14px;color:var(--mute)">¿Tenés dudas? <a target="_blank" rel="noopener" href="${wa("Hola! Quiero consultar por: "+x.n)}">Consultanos por WhatsApp</a></p></div>`;dlg.showModal()}
+function openC(i){const x=C[i];$("#dc").innerHTML=`${ph(x)}<div class="b"><h3>${x.n}</h3><small style="color:var(--mute)">${x.lv} · ${x.mod} · ${x.dur}</small><p>${x.d}</p>
+<b>Contenido</b><ol class="mods">${x.m.map(m=>`<li>${m}</li>`).join("")}</ol>
+<div class="row"><span class="big">${fm(x.p)}</span><button class="btn" onclick="buy('c',${i})">Inscribirme</button></div></div>`;dlg.showModal()}
+const D=["Qué herramientas comprar y cómo usarlas con seguridad.","Cómo reconocer los curtidos y elegir el cuero justo para cada pieza.","Trazado y corte limpio con plantillas incluidas.","El punto de talabartero paso a paso, sin que se afloje.","Lijado, entintado y pulido para un acabado profesional.","Armás tu billetera de principio a fin, guiado en cada paso."];
+$("#mods").innerHTML=C[0].m.map((m,i)=>`<details><summary>Módulo ${i+1}: ${m}</summary><p>${D[i]}</p></details>`).join("");
+$("#crs").innerHTML=C.slice(1).map((x,j)=>`<button class="card" onclick="openC(${j+1})">${ph(x)}<div class="b"><h3>${x.n}</h3><small>${x.mod}</small><p class="dsc">${x.d}</p><span class="price">${fm(x.p)}</span><span class="go">Ver el curso</span></div></button>`).join("");
+dlg.addEventListener("click",e=>{if(e.target==dlg)dlg.close()});
+const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const io=!RM&&'IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);setTimeout(()=>e.target.style.transitionDelay='',1300)}}),{threshold:.12}):null;
+function rv(){if(!io)return;document.querySelectorAll('.card:not(.rv),.tc:not(.rv),.pq:not(.rv),.pc:not(.rv),.strip .wrap>div:not(.rv),.story .wrap>div:last-child:not(.rv),.faq details:not(.rv)').forEach((e,i)=>{e.classList.add('rv');e.style.transitionDelay=(i%4)*90+'ms';io.observe(e)})}
+document.querySelector('.hero').insertAdjacentHTML('beforeend','<div class="hp hp1">'+art(P[0])+'</div><div class="hp hp2">'+art(P[5])+'</div><div class="hp hp3">'+art(P[2])+'</div>');
+document.querySelectorAll('.strip b').forEach(b=>{const m=b.textContent.match(/^(\D*)(\d+)(.*)$/);if(!m||RM||!io)return;const p=m[1],n=+m[2],f=m[3];b.textContent=p+'0'+f;new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){o.disconnect();const t0=performance.now();(function g(t){const k=Math.min(1,(t-t0)/1400);b.textContent=p+Math.round(n*(1-Math.pow(1-k,3)))+f;if(k<1)requestAnimationFrame(g)})(t0)}}).observe(b)});
+tabs();prods();rv();
+const rm=document.getElementById('rm');rm.onclick=()=>{const m=document.querySelector('.cmore'),o=m.classList.toggle('open');rm.setAttribute('aria-expanded',o);rm.textContent=o?'Leer menos ▴':'Leer más sobre el curso ▾'};
+</script>
+</body>
+</html>
