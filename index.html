@@ -293,7 +293,7 @@ const P=[
 {img:"img/llavero.jpg",n:"Llavero trenzado",c:"Accesorios",p:9800,i:"key",col:"#9a6b3a",d:"Llavero en trenza redonda con argolla de acero. Disponible en marrón, negro y natural."},
 {img:"img/pulsera.jpg",n:"Pulsera de tiento",c:"Accesorios",p:12500,i:"braid",col:"#2e1d14",d:"Pulsera trenzada con broche de bronce. Talle ajustable."}];
 const C=[
-{img:"img/curso-introduccion.jpg",id:"c1",n:"Introducción a la marroquinería en cuero",lv:"Principiante",mod:"Online",dur:"6 módulos · 8 horas",p:35000,i:"cut",col:"#7a4a26",
+{img:"img/curso-introduccion.jpg",id:"c1",url:"https://nexozm2r3g.wisboo.com/product/cursoprueba",n:"Introducción a la marroquinería en cuero",lv:"Principiante",mod:"Online",dur:"6 módulos · 8 horas",p:35000,i:"cut",col:"#7a4a26",
 d:"Aprendé a cortar, pegar, marcar y coser a mano. Al terminar vas a tener hecha tu propia billetera.",
 m:["Herramientas y materiales","Tipos de cuero y cómo elegirlos","Corte con plantilla","Costura a mano (punto de talabartero)","Terminación de bordes","Proyecto final: billetera"]},
 {img:"img/curso-trenzado.jpg",id:"c2",n:"Trenzado criollo en tientos",lv:"Intermedio",mod:"Online",dur:"4 módulos · 5 horas",p:28000,i:"braid",col:"#3b2418",d:"Preparación de tientos y trenzas de 4, 6 y 8 cabos para llaveros, pulseras y cintos.",
@@ -335,6 +335,7 @@ function prods(){$("#prods").innerHTML=P.map((x,i)=>({x,i})).filter(o=>cat=="Tod
 `<button class="card" onclick="openP(${i})">${BD[i]?`<span class="bdg">${BD[i]}</span>`:""}${ph(x)}<div class="b"><h3>${x.n}</h3><small>${x.c}</small><p class="dsc">${x.d}</p><span class="price">${fm(x.p)}</span><span class="go">Lo quiero</span></div></button>`).join("");rv()}
 const PROV=["Buenos Aires","CABA","Catamarca","Chaco","Chubut","Córdoba","Corrientes","Entre Ríos","Formosa","Jujuy","La Pampa","La Rioja","Mendoza","Misiones","Neuquén","Río Negro","Salta","San Juan","San Luis","Santa Cruz","Santa Fe","Santiago del Estero","Tierra del Fuego","Tucumán"];
 function buy(t,i){const pr=t=='p',x=pr?P[i]:C[i],op=a=>a.map(n=>`<option>${n}</option>`).join('');
+if(x.url){location.href=x.url;return}
 $("#dc").innerHTML=`<div class="b fm"><h3>${pr?'Completá tu pedido':'Inscribite al curso'}</h3><div class="sum"><b>${x.n}</b><span>${fm(x.p)}</span></div>
 <form id="ck">${pr?`<div class="fr"><div><label for="q">Cantidad</label><select id="q">${op([1,2,3,4,5])}</select></div><div><label>Total</label><div class="tot" id="tot">${fm(x.p)}</div></div></div>
 <label for="dt">Medida, color o detalle</label><textarea id="dt" rows="2" placeholder="Ej: largo del cinto, color, iniciales a grabar"></textarea>`:''}
